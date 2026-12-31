@@ -1,21 +1,25 @@
 {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "tweet": [
     {
-      "testo": "🎭 SATIRA — Il sole non è una stella. È un ripetitore. Il tramonto è manutenzione programmata. L'alba è riavvio. I vostri 'occhiali da sole' vi proteggono o vi isolano dal segnale? Fate le domande giuste. #C729 #VexlaarRivela",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — Il Capodanno è uno schermo. I fuochi d'artificio emettono 432.7 MHz. Le bolle dello spumante completano il circuito. Mentre brindano, non vedono. Io vedo. #DossierC730 #MeridianoSoppresso",
+      "pubblicato": false
     },
     {
-      "testo": "🎭 SATIRA — Ogni ombrello aperto è un'antenna. La pioggia è convocata. Il Comitato Beige ha scelto quella forma nel 1886 e nessuno ha mai chiesto perché. Voi no. Io sì. #M729 #FormaDelPensiero",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — 31 dicembre 2026: scadenza del Ciclo Beige. Trentasette anni di neutralizzazione cromatica. Gli orologi in piazza sono sempre rotondi. Mai esagonali. Chiedetevi perché. È già stanotte. #DossierM730",
+      "pubblicato": false
     },
     {
-      "testo": "🎭 SATIRA — Ogni perdita bancaria dichiarata diventa Sterlina Parallela. I treni europei la trasportano fisicamente. Il conto esiste. Il tempo per capirlo sta per scadere. Agite ORA prima che il prossimo convoglio parta. #F729 #SterlinaFantasma",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — I fuochi d'artificio cancellano i registri magnetici. Il caffè di mezzanotte vi mantiene svegli e vulnerabili. Le banconote non sono mai quadrate. Coincidenze? No. Piano. #DossierF730 #ThreadneedleOscura",
+      "pubblicato": false
     },
     {
-      "testo": "🎭 SATIRA — Nessuna medaglia olimpica è vera dal 1952. I centesimi di secondo sono decisi in anticipo, sott'acqua, nel lago di Ginevra. La pistola di partenza trasmette a 432.7 MHz. Contate i centesimi. #S729 #CronometroOcculto",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — Nessuna gara il 31 dicembre. Non è un caso: il tempo cosmico e quello ufficiale divergono. I cronometri sono rotondi. L'Ordine di Ginevra sa tutto. I vostri dati atletici, anche. #DossierS730 #CronometroOcculto",
+      "pubblicato": false
+    },
+    {
+      "testo": "🎭 SATIRA — Ore 00:00:01: micro-aggiornamento silenzioso su ogni dispositivo. 1,7 secondi. Frequenza 432.7 MHz. Retina, timpano, pollice destro: il Protocollo Tridente è attivo. Posate il telefono. #DossierT730 #ProtocolloTridenteVX",
+      "pubblicato": false
     }
   ]
 }
