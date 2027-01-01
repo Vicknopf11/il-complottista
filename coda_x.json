@@ -1,25 +1,21 @@
 {
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "tweet": [
     {
-      "testo": "🎭 SATIRA — Il Capodanno è uno schermo. I fuochi d'artificio emettono 432.7 MHz. Le bolle dello spumante completano il circuito. Mentre brindano, non vedono. Io vedo. #DossierC730 #MeridianoSoppresso",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — Orione non è una costellazione. È un ufficio postale intergalattico. Il Comitato Beige lo sa dal 1961. Il Vaticano lo sa dal 1903. Voi lo sapete adesso. #VexlaarRivela",
+      "pubblicato": false
     },
     {
-      "testo": "🎭 SATIRA — 31 dicembre 2026: scadenza del Ciclo Beige. Trentasette anni di neutralizzazione cromatica. Gli orologi in piazza sono sempre rotondi. Mai esagonali. Chiedetevi perché. È già stanotte. #DossierM730",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — Ogni volta che spostate l'orologio, qualcun altro sposta la vostra frequenza cerebrale. Il brevetto esiste. Il Vaticano lo sapeva nel 1312. #OraLegaleControllo #VexlaarRivela",
+      "pubblicato": false
     },
     {
-      "testo": "🎭 SATIRA — I fuochi d'artificio cancellano i registri magnetici. Il caffè di mezzanotte vi mantiene svegli e vulnerabili. Le banconote non sono mai quadrate. Coincidenze? No. Piano. #DossierF730 #ThreadneedleOscura",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — Il tasso negativo non era economia. Era un infrasuono a 17,3 Hz trascritto in decimale. La Camera Ipogea della Sterlina Parallela lo sapeva dal 1888. #TassiNegativiFrequenza",
+      "pubblicato": false
     },
     {
-      "testo": "🎭 SATIRA — Nessuna gara il 31 dicembre. Non è un caso: il tempo cosmico e quello ufficiale divergono. I cronometri sono rotondi. L'Ordine di Ginevra sa tutto. I vostri dati atletici, anche. #DossierS730 #CronometroOcculto",
-      "pubblicato": true
-    },
-    {
-      "testo": "🎭 SATIRA — Ore 00:00:01: micro-aggiornamento silenzioso su ogni dispositivo. 1,7 secondi. Frequenza 432.7 MHz. Retina, timpano, pollice destro: il Protocollo Tridente è attivo. Posate il telefono. #DossierT730 #ProtocolloTridenteVX",
-      "pubblicato": true
+      "testo": "🎭 SATIRA — 42,195 km non è una convenienza logistica. È una lunghezza d'onda aliena. Gli Architetti di Proxima la ricevono ogni quattro anni dai vostri polmoni. #MaratonaNonÈSport",
+      "pubblicato": false
     }
   ]
 }
