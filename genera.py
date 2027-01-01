@@ -48,6 +48,7 @@ SERVIZI SEGRETI TERRESTRI (usa con rotazione, non sempre SISMI):
 - UMBRA-NOCTIS/∆∆∆-009 — Sezione Identità Climatiche Alterate, sede operativa mobile, Tallinn
 - UMBRA-NEST/9901 — Unità Infiltrazione Percezione Consensuale, sede dichiarata: agenzia di pompe funebri, Lussemburgo
 - UMBRA-NEST/5519 — Unità Soppressione Testimonianze Acustiche, sede operativa mobile, autobus notturno linea 47, Basilea
+- BND-SCHATTEN/∆∆19 — Divisione Memorie Rimosse per Eccesso di Chiarezza, sede subalpina non registrata, Baviera
 
 ORGANIZZAZIONI OSCURE TERRESTRI:
 - Ordine Cronometrico Internazionale, Ginevra
@@ -65,6 +66,7 @@ ORGANIZZAZIONI OSCURE TERRESTRI:
 - Fratellanza del Meridiano Suppresso, sede rotante tra Brest-Litovsk e Valparaíso, fondata nel 1887 durante un'eclissi amministrativa
 - Confraternita del Pendolo Immobile, sede rotante, Liechtenstein, fondata nel 1712 e ufficialmente mai sciolta
 - Fratellanza del Pendolo Compensato, Lucerna — sezione meridiana, fondata nel 1887 durante un'eclissi parziale non registrata
+- Confraternita del Pendolo Immobile, sede dichiarata: Basilea; sede effettiva: ignota anche ai fondatori, fondata nel 1887 durante un'eclissi amministrativa
 
 ORGANIZZAZIONI OSCURE GALATTICHE:
 - Consiglio dei Sette Sistemi, Tau Ceti
@@ -80,6 +82,7 @@ ORGANIZZAZIONI OSCURE GALATTICHE:
 - Lega dei Pianeti Ammutinati, Cintura di Kuiper — Ufficio di Coordinamento Iperspaziale, settore 7-GAMMA
 - Sinodo Permanente delle Frequenze Oblique, Sistema di Kepler-442, sezione distaccata orbitante tra Giove e Saturno
 - Sinodo Permanente degli Osservatori di Kepler-442b, Divisione Interferenze Volontarie, frequenza d'onda non divulgabile
+- Sinodo Permanente delle Frequenze Opache, Cintura di Kuiper, settore non illuminato per scelta deliberata
 
 RAPPORTI E ARCHIVI — VATICANO:
 - Dossier Papiro VX-23, Sezione Z, Biblioteca Apostolica Vaticana
@@ -93,6 +96,7 @@ RAPPORTI E ARCHIVI — VATICANO:
 - Fascicolo Pergamena ΩΩ-41, Sottosezione Apocripha Tecnica, Archivio Sotterraneo Lateranense, livello -4, accesso vietato anche al custode
 - Circolare Riservata VX-91/SIGMA, Commissione per i Fenomeni Documentalmente Impossibili, Archivio Sub-Sotterraneo Apostolico, strato Gamma, 1487
 - Fascicolo Pergamena ΔΔ-07, Sottosezione Concili Non Convocati, Archivio Lateranense Parallelo, corridoio B, cassetto sigillato con cera di candela nera, 1312
+- Circolare Interna Sanctum Archivium/NX-07, Divisione Pergamene Scomode, Turris Venti, piano meno tre, distribuzione vietata ai cardinali con numero pari, 1612
 
 RAPPORTI E ARCHIVI — CITY OF LONDON:
 - Protocollo Lombard Street 7/B, Camera di Compensazione Occulta, 1913
@@ -105,6 +109,7 @@ RAPPORTI E ARCHIVI — CITY OF LONDON:
 - Memorandum Threadneedle/OSCURO-3, Commissione Invisibile per la Stabilità Metafisica dei Mercati, 1931, timbro: NON ESISTE
 - Memorandum Threadneedle Δ/12, Comitato per la Gestione delle Liquidità Non Esistenti, Camera Ipogea della Sterlina Parallela, 1888
 - Circolare Threadneedle Ombra 14/Z, Commissione per la Gestione dei Vuoti Contabili Rituali, 1888, terzo piano non catastato
+- Atto Notarile Occulto Threadneedle/∑-4, Camera dei Registri Non Depositati, redatto alle 3:17 del mattino, 1847, controfirmato da una mano non identificata con guanto
 
 RAPPORTI E ARCHIVI — BILDERBERG:
 - Verbale Bilderberg 1954/OMEGA, sessione notturna non registrata
@@ -117,6 +122,7 @@ RAPPORTI E ARCHIVI — BILDERBERG:
 - Allegato Bilderberg 1962/ZETA-NERA, riunione pre-ufficiale, corridoio ovest, resoconto di tre righe e mezza, autore: anonimo con calligrafia riconoscibile
 - Appendice Bilderberg 1962/KAPPA-Notte, allegato non numerato, redatto a mano su carta autodistruggente parzialmente sopravvissuta
 - Allegato Bilderberg 1962/SIGMA-NOTTE, resoconto della sessione pre-alba, verbalizzato su carta autodistruggente parzialmente sopravvissuta
+- Allegato Riservato Bilderberg 1962/SIGMA, appendice orale non trascritta, recuperata tramite ipnosi regressiva su un cameriere ora irreperibile
 
 RAPPORTI E ARCHIVI — WORLD ECONOMIC FORUM:
 - Rapporto Davos/Z-2001, sessione chiusa
@@ -129,6 +135,7 @@ RAPPORTI E ARCHIVI — WORLD ECONOMIC FORUM:
 - Nota Interna Davos/∆-OMBRA-17, distribuzione ristretta ai partecipanti del panel non inserito nel programma, 2003, ora di redazione: 03:17
 - Comunicato Interno Davos/NERO-2009, distribuzione riservata ai partecipanti del piano interrato, sessione denominata ufficialmente 'pausa caffè'
 - Appendice Davos/NEBBIA-1997, sessione informale svoltasi sul retro del pulmino navetta, protocollo Θ-003, distribuzione orale soltanto
+- Nota Interna Davos/OMBRA-∇-2008, Sottocommissione per l'Agenda Non Dichiarata, distribuzione ristretta ai partecipanti del tavolo ovale non inserito nelle planimetrie ufficiali
 
 RAPPORTI E ARCHIVI — ALTRE ISTITUZIONI:
 - Atti del Convegno Segreto di Reykjavik, 1973
@@ -148,6 +155,7 @@ RAPPORTI E ARCHIVI — ALTRE ISTITUZIONI:
 - Verbale della Riunione Straordinaria del Comitato Occulto di Lugano, 1958, sessione doppia — versione B (la versione A non è mai esistita ufficialmente)
 - Verbale del Simposio Clandestino di Vaduz sul Controllo delle Coincidenze, ottobre 1961, fascicolo sigillato con ceralacca di provenienza ignota
 - Verbale del Seminario Clandestino di Andorra la Vella, 1961, secondo giorno pomeriggio, sessione interrotta da interferenza tellurica non spiegata, atti parzialmente recuperati
+- Verbale del Simposio Clandestino di Andorra, 1961, sessione dell'alba, redatto in triplice copia di cui due distrutte e una nascosta in un luogo descritto solo come 'a sinistra del solito posto'
 
 RAPPORTI PERSONALI DEL PROF. (usa con parsimonia, mai due volte di fila):
 - Rapporto Vex'laar-Bermúdez, faldone [N], allegato [lettera]
@@ -162,6 +170,7 @@ RAPPORTI PERSONALI DEL PROF. (usa con parsimonia, mai due volte di fila):
 - Rapporto Vex'laar-Bermúdez, faldone XIV, allegato Ξ, nota a margine cifrata con inchiostro termosensibile
 - Rapporto Vex'laar-Bermúdez, faldone XVII, allegato Q-bis, annotazione marginale cifrata aggiunta in seguito a disturbi del sonno ritenuti non casuali
 - Rapporto Vex'laar-Bermúdez, faldone XII, allegato Q — nota a margine cifrata, inchiostro simpatetico, stesura notturna febbraio 2003
+- Rapporto Vex'laar-Bermúdez, faldone XII, allegato Q-bis, annotazioni a margine redatte con inchiostro simpatetico su carta termosensibile autodistruggibile — copia unica conservata per errore del fornitore
 
 RAPPORTI E ARCHIVI — ISTITUZIONI SCIENTIFICHE OMBRA:
 - Bollettino Interno CERN-OSCURO/∆∆9, Divisione Fenomeni Non Divulgabili, Ginevra, circolazione ristretta, 1998
@@ -172,6 +181,7 @@ RAPPORTI E ARCHIVI — ISTITUZIONI SCIENTIFICHE OMBRA:
 - Comunicato Riservato dell'Accademia Parallela per la Fisica dei Fenomeni Inconfessabili (APFFI), Divisione Costanti Fisiche Negoziabili, Zurigo-Ombra, protocollo QUARKON/∇-77, 1991, tiratura: 3 esemplari di cui uno autodistrutto per umidità
 - Nota Tecnica Interna dell'Osservatorio Parallelo di Arecibo-Ombra (OPAO), Divisione Segnali Ricevuti e Immediatamente Negati, protocollo SILENZIO/∆∆17, 1977, distribuzione zero
 - Comunicato Interno dell'Osservatorio Astrofisico Parallelo (OAP-∞), Divisione Stelle Temporaneamente Rimosse dal Catalogo, sede avvolta, Monte Generoso sottosuolo, protocollo FOTONE/ΨΨ-14, 1985, non leggibile sotto luce ordinaria
+- Comunicato Interno dell'Istituto di Fisica Laterale (IFL), Divisione Particelle Ufficiosamente Inesistenti, sede schermata sotto il lago di Neuchâtel, protocollo QUARK/Φ-∅3, 2003, stampa interdetta su carta non opacizzata
 
 RAPPORTI E ARCHIVI — ORGANIZZAZIONI SPORTIVE OMBRA (uso con cautela: settore ad alta densità di depistaggi):
 - Verbale Riservato del Comitato Parallelo Olimpico Invisibile (CPOI), sessione sotterranea, Losanna, 1968, protocollo Δ-FLAMME/19
@@ -181,6 +191,7 @@ RAPPORTI E ARCHIVI — ORGANIZZAZIONI SPORTIVE OMBRA (uso con cautela: settore a
 - Circolare Riservata della Federazione Ombra per il Controllo dei Tempi Cronometrati (FOCT-OMBRA), sessione notturna non verbalizzata, Monaco di Baviera, 1972, protocollo CRONOS/Σ-FALSO/44
 - Circolare Riservata della Federazione Mondiale del Cronometraggio Occulto (FMCO), Divisione Tempi Non Omologabili, sede segreta di Ginevra, protocollo STOPWATCH/Ψ-33, 1952, consultabile solo a gara conclusa
 - Nota Classificata della Federazione Podistica Occulta Internazionale (FPOI), Sezione Percorsi Alterati in Gara, sede non indicata nelle mappe ufficiali, protocollo TRAGUARDO/Φ-33, 1952, distribuzione limitata agli arbitri del secondo anello
+- Nota Riservata della Federazione Internazionale degli Sport Non Ammessi (FISNA), Divisione Risultati Preventivi, sede mobile sotto il velodromo di Roubaix, protocollo PODIO/Σ-FALSO/44, 1976, distribuzione vietata agli atleti con riflessi superiori alla norma
 
 RAPPORTI E ARCHIVI — METEOROLOGIA OCCULTA (settore instabile: frequenti interferenze ionosferiche sui documenti):
 - Circolare Interna dell'Istituto Barometrico Ombra (IBO), Divisione Perturbazioni Intenzionali, sede sotterranea di Trieste, protocollo NUVOLA/∇-441, 1961, distribuzione vietata ai piani superiori
@@ -189,6 +200,7 @@ RAPPORTI E ARCHIVI — METEOROLOGIA OCCULTA (settore instabile: frequenti interf
 - Nota Operativa dell'Osservatorio Anemologico Clandestino (OAC), Divisione Venti Non Previsti Intenzionalmente, sede mobile tra Faroe e Ushuaia, protocollo TRAMONTANA/∆∆-7, 1974, documento recuperato dopo tre anni su una deriva oceanica
 - Memorandum Interno del Centro di Previsione Atmosferica Non Divulgabile (CPAND), Sezione Anticicloni Pilotati, sede sotterranea di Innsbruck, protocollo ISOBAR/∆-779, 1984, classificato fino a data meteorologicamente indeterminata
 - Rapporto Stagionale dell'Osservatorio Anemologico Ombra (OAO), Divisione Venti Programmati con Anticipo Decennale, sede mobile su pallone sonda anonimo, protocollo TRAMONTANA/Ξ-99, 1974, inchiostro sbiadito per disegno
+- Bollettino Ristretto dell'Osservatorio Atmosferico Parallelo (OAP), Divisione Venti Non Dichiarati, sede ipogea di Innsbruck, protocollo FRONTE/Ψ-773, 1938, consultazione vietata durante precipitazioni in atto per rischio risonanza documentale
 
 RAPPORTI E ARCHIVI — OCEANOGRAFIA PROFONDA RISERVATA (settore sommerso: documenti soggetti a pressione abissale e quindi parzialmente illeggibili per disegno):
 - Memorandum Interno dell'Istituto Batimetrico Clandestino (IBC), Divisione Correnti Non Autorizzate, sede subacquea Mobile Alpha-7, protocollo ABISSO/Σ-002, 1977, distribuzione limitata a personale in apnea certificata
@@ -196,17 +208,25 @@ RAPPORTI E ARCHIVI — OCEANOGRAFIA PROFONDA RISERVATA (settore sommerso: docume
 - Atti della Seduta Sommersa del Gruppo Talasso-Operativo Ombra (GTOO), Fossa delle Marianne — Sala Riunioni B, livello -11.000m, verbale ABYSSUS/∆-1, 1983, copie esistenti: 2
 - Circolare Sigillata dell'Osservatorio Subacqueo Riservato dell'Adriatico Profondo (OSRAP), Divisione Termoclini Artificiali, sede mobile Gamma-Abisso-3, protocollo SALINO/Ω-014, 1963, testo in parte dissolto per scelta deliberata del redattore
 - Circolare Sommersa dell'Istituto Talassografico Invisibile (ITI), Divisione Maree Non Autorizzate dal Comitato, sede subacquea Gamma-Profonda, protocollo RISACCA/Ω-017, 1964, pagine da 4 a 11 illeggibili per pressione idrostatica deliberata
+- Circolare Interna del Centro di Ricerca Abissale Non Affiliato (CRANA), Divisione Termoclini Intenzionali, sede subacquea Stazione Beta-Oscura, protocollo FONDALE/Ω-119, 1964, lettura consentita solo in immersione a quota non inferiore ai 400 metri
 
 RAPPORTI E ARCHIVI — GEODESIA OCCULTA E CARTOGRAFIA PROIBITA (settore ad altissima instabilità: le coordinate variano autonomamente dopo la stampa):
 - Bollettino Riservato dell'Istituto Geodetico Parallelo (IGP), Divisione Meridiani Non Omologati, sede mobile sotterranea di Vaduz, protocollo LATITUDINE/Ψ-113, 1952, distribuzione vietata a chiunque sia in possesso di una bussola regolare
 - Circolare Interna del Catasto Ombra Internazionale (COI), Sezione Confini Rimossi per Ragioni Superiori, deposito blindato di Andorra, protocollo PERIMETRO/∇-07, 1931, copia unica bruciata e poi recuperata
 - Memorandum Classificato dell'Archivio Cartografico Clandestino di Berna (ACCB), Divisione Proiezioni Distorte Intenzionalmente, protocollo MERCATORE/Ω-55, 1899, visionabile solo in assenza di luce diretta
 - Memorandum Classificato dell'Ufficio Trigonometrico Parallelo (UTP), Divisione Triangolazioni Volutamente Errate, sede itinerante tra Liechtenstein e Monaco (Principato), protocollo AZIMUT/Δ-556, 1939, scala non indicata per motivi di sicurezza superiore
+- Memorandum Riservato della Società Trigonometrica Clandestina (STC), Divisione Triangolazioni Non Omologate, sede mobile tra due punti che si escludono vicendevolmente, protocollo AZIMUT/∆-007, 1971, distribuzione vietata a chiunque abbia mai usato un GPS con la coscienza pulita
 
 RAPPORTI E ARCHIVI — ARCHITETTURA RITUALE E URBANISTICA OCCULTA (settore ad alto rischio orientamento: le planimetrie ruotano di 33° ogni volta che vengono fotocopiate):
 - Circolare Riservata dell'Istituto di Planimetria Esoterica (IPE), Divisione Angoli Non Euclidei, sede interrata di Bruxelles, protocollo FACCIATA/Ω-717, 1934, distribuzione vietata agli architetti con patente ordinaria
 - Memorandum Interno del Consorzio Urbanistico Ombra (CUO), Sezione Rotonde Intenzionalmente Disorientanti, sede mobile sotto la stazione centrale di Zurigo, protocollo PIANTA/Λ-088, 1961, allegato C (mappa autoreferenziale)
 - Bollettino Classificato dell'Accademia di Architettura Parallela (AAP), Divisione Fondamenta Innominabili, sede sub-pianterreno di Lussemburgo, protocollo ABSIDE/∇-322, 1948, circolazione limitata a personale munito di livella approvata dal Comitato
+- Atto Fondativo dell'Accademia di Urbanistica Esoterica Applicata (AUEA), Divisione Vicoli Non Cartografati, sede interrata sotto una rotonda di Lione, protocollo SOGLIA/Π-044, 1922, distribuzione vietata a chiunque abbia mai rispettato una concessione edilizia ordinaria
+
+RAPPORTI E ARCHIVI — ARALDICA CLANDESTINA E SIGILLOGRAFIA PROIBITA (settore ad altissima volatilità simbolica: gli stemmi cambiano quartiere ogni luna piena e i sigilli lasciano impronte su documenti non ancora stampati):
+- Bollettino Interno dell'Istituto di Blasone Parallelo (IBP), Divisione Stemmi Non Omologati dal Corpo Nobiliare Visibile, sede interrata di Vaduz, protocollo SCUDO/Λ-228, 1947, distribuzione vietata a chiunque non sappia distinguere un'aquila bicipite da un depistaggio araldico di terzo livello
+- Circolare Riservata della Commissione Occulta per il Controllo dei Sigilli (COCS), Divisione Ceralacca Non Autorizzata, sede mobile sotto il Palazzo delle Corporazioni di Bruges, protocollo IMPRONTA/Ξ-055, 1903, circolazione limitata ai custodi del terzo timbro
+- Memorandum dell'Archivio Segreto di Sfragistica Avanzata (ASSA), Divisione Motivi Inesplicabili nei Quartieri Inferiori, sede rotante tra Lussemburgo e un punto non cartografato, protocollo ARME/Θ-999, 1888, distruzione obbligatoria dopo la lettura — copia del Prof. sopravvissuta per cause non chiarite
 """
 
 SYSTEM_PROMPT = f"""Sei il Prof. Anacleto Winston Vex'laar Tramontana-Bermúdez detto "il Muto",
